@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'name' => 'arts/fluid-design-system',
+        'pretty_version' => 'v1.0.0',
+        'version' => '1.0.0.0',
+        'reference' => '2677849df186aec825b3eab2ee3c50a96a503408',
+        'type' => 'wordpress-plugin',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => false,
+    ),
+    'versions' => array(
+        'arts/elementor-extension' => array(
+            'pretty_version' => 'v1.0.1',
+            'version' => '1.0.1.0',
+            'reference' => 'b2f7cf3e3035283793d83e3cfa878dcb22e25c4c',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../arts/elementor-extension',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'arts/fluid-design-system' => array(
+            'pretty_version' => 'v1.0.0',
+            'version' => '1.0.0.0',
+            'reference' => '2677849df186aec825b3eab2ee3c50a96a503408',
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'arts/utilities' => array(
+            'pretty_version' => 'v1.0.0',
+            'version' => '1.0.0.0',
+            'reference' => 'c5c7747f6a45b481e9e2210a26caee9e43c2a8ec',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../arts/utilities',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+    ),
+);

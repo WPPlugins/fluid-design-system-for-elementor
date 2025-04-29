@@ -1,0 +1,155 @@
+/*!
+ * Fluid Design System for Elementor v0.0.0
+ * Copyright © 2025
+ * Author: Artem Semkin
+ * License: GPL-3.0
+ * Website: https://artemsemkin.com
+ * Repository: https://github.com/artkrsk/fluid-design-system-for-elementor
+ * Generated on: 2025-04-29
+ */
+
+.e-units-fluid input[type=text],
+.e-units-fluid input[type=number] {
+  display: none;
+}
+.e-units-fluid .elementor-control-fluid-selector-container {
+  display: block;
+  width: 100%;
+}
+.e-units-fluid .elementor-slider-input {
+  display: none;
+}
+
+.elementor-control-fluid-selector-container {
+  display: none;
+  position: relative;
+}
+
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper {
+  position: relative;
+}
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  cursor: pointer;
+  flex-basis: 100%;
+  font-family: inherit;
+  font-size: var(--control-title-size);
+  font-style: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+  padding-inline-end: 20px;
+  padding-inline-start: 5px;
+  text-transform: inherit;
+}
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper ul {
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper ul li {
+  flex: 1 1 calc(50% - 8px);
+  width: calc(50% - 8px);
+  max-width: 100%;
+  transition: none;
+}
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper ul li:focus-within {
+  flex: 1 1 calc(50% - 8px);
+}
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper ul li:last-child {
+  flex: 0 1 25%;
+  width: 25%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper .elementor-link-dimensions,
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper .elementor-link-gaps {
+  background-color: var(--e-a-bg-default);
+  border: var(--e-a-border-bold);
+  border-end-end-radius: var(--e-a-border-radius);
+  border-end-start-radius: var(--e-a-border-radius);
+  border-inline-start: var(--e-a-border-bold);
+  border-start-end-radius: var(--e-a-border-radius);
+  border-start-start-radius: var(--e-a-border-radius);
+  cursor: pointer;
+  outline: none;
+  padding: 0;
+}
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper .elementor-link-dimensions:not(.unlinked),
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper .elementor-link-gaps:not(.unlinked) {
+  background-color: var(--e-a-bg-active-bold);
+  border-color: var(--e-a-border-color-bold);
+  color: var(--e-a-color-txt-accent);
+}
+.e-units-fluid.e-units-custom .elementor-control-fluid-selector-container:after {
+  content: "\e8ad";
+  font-family: eicons;
+  font-size: 12px;
+  pointer-events: none;
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: initial;
+  height: initial;
+}
+
+.elementor-control-fluid-selector-container:has(.select2-hidden-accessible):after {
+  display: none;
+}
+.select2-container--default + .elementor-control-fluid-selector-container:after {
+  display: none;
+}
+
+.select2-container--nowrap li.select2-results__option {
+  white-space: nowrap;
+}
+
+.select2-container.select2-container--width-auto:not(.elementor-control-input-wrapper .select2-container.select2-container--width-auto) {
+  width: auto !important;
+  max-width: 100%;
+}
+
+.select2-container.select2-container--default .select2-selection--single.select2-selection--height-large {
+  height: 33px;
+  display: flex;
+  align-items: center;
+}
+.select2-container.select2-container--default .select2-selection--single.select2-selection--height-large .select2-selection__arrow {
+  height: 33px;
+}
+
+.e-units-fluid.e-units-custom .elementor-control-input-wrapper select.e-select-placeholder {
+  color: var(--e-a-color-txt-muted);
+  font-style: italic;
+}
+
+.select2-result-fluid-spacing-formatted {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.select2-result-fluid-spacing-formatted__header {
+  line-height: 1;
+  padding-top: 4px;
+}
+.select2-result-fluid-spacing-formatted__footer {
+  font-size: 80%;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 1.05;
+  color: var(--e-a-color-txt-muted);
+}
+.select2-result-fluid-spacing-formatted--inherit {
+  font-style: italic;
+  color: var(--e-a-color-txt-muted);
+}
+.select2-result-fluid-spacing-formatted__divider:before {
+  content: "@";
+}
+.select2-result-fluid-spacing-formatted__size-divider:before {
+  content: " ~ ";
+}
