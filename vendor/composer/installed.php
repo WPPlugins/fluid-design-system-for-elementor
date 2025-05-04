@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'arts/fluid-design-system',
-        'pretty_version' => 'v1.0.1',
-        'version' => '1.0.1.0',
-        'reference' => '30dcfa0935adcc534ecbf401a54b0fc95639a315',
+        'pretty_version' => 'v1.0.2',
+        'version' => '1.0.2.0',
+        'reference' => '4b57e7e82f50dedc3f8731f43734dd8096a5cee6',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'arts/fluid-design-system' => array(
-            'pretty_version' => 'v1.0.1',
-            'version' => '1.0.1.0',
-            'reference' => '30dcfa0935adcc534ecbf401a54b0fc95639a315',
+            'pretty_version' => 'v1.0.2',
+            'version' => '1.0.2.0',
+            'reference' => '4b57e7e82f50dedc3f8731f43734dd8096a5cee6',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
