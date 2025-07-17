@@ -29,6 +29,7 @@ return array(
     'Arts\\Utilities\\Traits\\ACF' => $vendorDir . '/arts/utilities/src/php/Traits/ACF.php',
     'Arts\\Utilities\\Traits\\Blog' => $vendorDir . '/arts/utilities/src/php/Traits/Blog.php',
     'Arts\\Utilities\\Traits\\Conditions' => $vendorDir . '/arts/utilities/src/php/Traits/Conditions.php',
+    'Arts\\Utilities\\Traits\\ContactForm7' => $vendorDir . '/arts/utilities/src/php/Traits/ContactForm7.php',
     'Arts\\Utilities\\Traits\\Elementor' => $vendorDir . '/arts/utilities/src/php/Traits/Elementor.php',
     'Arts\\Utilities\\Traits\\Elementor\\Controls' => $vendorDir . '/arts/utilities/src/php/Traits/Elementor/Controls.php',
     'Arts\\Utilities\\Traits\\Elementor\\Document' => $vendorDir . '/arts/utilities/src/php/Traits/Elementor/Document.php',

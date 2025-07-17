@@ -54,6 +54,7 @@ class ComposerStaticInit48920089d6c6d5b40db94feb8aefd091
         'Arts\\Utilities\\Traits\\ACF' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/ACF.php',
         'Arts\\Utilities\\Traits\\Blog' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Blog.php',
         'Arts\\Utilities\\Traits\\Conditions' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Conditions.php',
+        'Arts\\Utilities\\Traits\\ContactForm7' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/ContactForm7.php',
         'Arts\\Utilities\\Traits\\Elementor' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor.php',
         'Arts\\Utilities\\Traits\\Elementor\\Controls' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor/Controls.php',
         'Arts\\Utilities\\Traits\\Elementor\\Document' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor/Document.php',
