@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-use \Elementor\Core\Kits\Documents\Kit;
+use Elementor\Core\Kits\Documents\Kit;
 
 /**
  * Class Tabs
@@ -17,14 +17,14 @@ class Tabs extends BaseManager {
 	/**
 	 * The tabs to register.
 	 *
-	 * @var array
+	 * @var array<int, array{file?: string, class: class-string}>
 	 */
 	public $tabs = array();
 
 	/**
 	 * The tabs references.
 	 *
-	 * @var array
+	 * @var array<int, class-string>
 	 */
 	public $references = array();
 
@@ -32,8 +32,14 @@ class Tabs extends BaseManager {
 		__DIR__ . '/../Tabs/BaseTab.php',
 	);
 
-	protected function apply_filters() {
-		$this->tabs = apply_filters( 'arts/elementor_extension/tabs/tabs', $this->tabs );
+	protected function apply_filters(): void {
+		/**
+		 * @var array<int, array{file?: string, class: class-string}> $filtered
+		 */
+		$filtered = apply_filters( 'arts/elementor_extension/tabs/tabs', $this->tabs );
+		if ( is_array( $filtered ) ) {
+			$this->tabs = $filtered;
+		}
 	}
 
 	/**
@@ -55,7 +61,11 @@ class Tabs extends BaseManager {
 				require_once $tab['file'];
 			}
 
-			if ( ! isset( $tab['class'] ) || ! class_exists( $tab['class'] ) ) {
+			if ( ! isset( $tab['class'] ) ) {
+				continue;
+			}
+
+			if ( ! class_exists( $tab['class'] ) ) {
 				continue;
 			}
 
@@ -69,7 +79,13 @@ class Tabs extends BaseManager {
 		add_filter( 'arts/elementor_extension/editor/live_settings', array( $this, 'add_tab_live_settings' ) );
 	}
 
-	public function add_tab_live_settings( $live_settings ) {
+	/**
+	 * Add tab live settings to the existing live settings array.
+	 *
+	 * @param array<int, string> $live_settings The existing live settings.
+	 * @return array<int, string> The modified live settings with tab controls.
+	 */
+	public function add_tab_live_settings( array $live_settings ): array {
 		$tab_live_controls = $this->get_tabs_live_controls();
 
 		$live_settings = array_merge( $live_settings, $tab_live_controls );
@@ -77,7 +93,13 @@ class Tabs extends BaseManager {
 		return $live_settings;
 	}
 
-	public function get_tabs_live_controls() {
+	/**
+	 * Get live controls from all registered tabs.
+	 *
+	 * @return array<int, string> The array of live control IDs.
+	 */
+	public function get_tabs_live_controls(): array {
+		/** @var array<int, string> $tabs_live_controls */
 		$tabs_live_controls = array();
 
 		foreach ( $this->tabs as $tab ) {
@@ -85,12 +107,15 @@ class Tabs extends BaseManager {
 			if ( defined( $tab['class'] . '::EDITOR_CHANGE_CALLBACK_CONTROLS' ) &&
 			is_array( $tab['class']::EDITOR_CHANGE_CALLBACK_CONTROLS ) &&
 			! empty( $tab['class']::EDITOR_CHANGE_CALLBACK_CONTROLS ) ) {
-				$tabs_live_controls = array_merge( $tabs_live_controls, $tab['class']::EDITOR_CHANGE_CALLBACK_CONTROLS );
+				/** @var array<int, string> $tab_controls */
+				$tab_controls       = $tab['class']::EDITOR_CHANGE_CALLBACK_CONTROLS;
+				$tabs_live_controls = array_merge( $tabs_live_controls, $tab_controls );
 			}
 		}
 
-		$tabs_live_controls = array_unique( $tabs_live_controls );
+		/** @var array<int, string> $unique_controls */
+		$unique_controls = array_unique( $tabs_live_controls );
 
-		return $tabs_live_controls;
+		return $unique_controls;
 	}
 }

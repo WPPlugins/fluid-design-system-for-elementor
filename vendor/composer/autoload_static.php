@@ -4,33 +4,42 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit48920089d6c6d5b40db94feb8aefd091
+class ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc
 {
     public static $prefixLengthsPsr4 = array (
-        'A' => 
+        'A' =>
         array (
             'Arts\\Utilities\\' => 15,
             'Arts\\FluidDesignSystem\\' => 23,
             'Arts\\ElementorExtension\\' => 24,
+            'Arts\\Base\\' => 10,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Arts\\Utilities\\' => 
+        'Arts\\Utilities\\' =>
         array (
             0 => __DIR__ . '/..' . '/arts/utilities/src/php',
         ),
-        'Arts\\FluidDesignSystem\\' => 
+        'Arts\\FluidDesignSystem\\' =>
         array (
             0 => __DIR__ . '/../..' . '/src/php',
         ),
-        'Arts\\ElementorExtension\\' => 
+        'Arts\\ElementorExtension\\' =>
         array (
             0 => __DIR__ . '/..' . '/arts/elementor-extension/src/php',
+        ),
+        'Arts\\Base\\' =>
+        array (
+            0 => __DIR__ . '/..' . '/arts/base/src/php',
         ),
     );
 
     public static $classMap = array (
+        'Arts\\Base\\Containers\\ManagersContainer' => __DIR__ . '/..' . '/arts/base/src/php/Containers/ManagersContainer.php',
+        'Arts\\Base\\Managers\\BaseManager' => __DIR__ . '/..' . '/arts/base/src/php/Managers/BaseManager.php',
+        'Arts\\Base\\Plugins\\BasePlugin' => __DIR__ . '/..' . '/arts/base/src/php/Plugins/BasePlugin.php',
+        'Arts\\ElementorExtension\\Containers\\ManagersContainer' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Containers/ManagersContainer.php',
         'Arts\\ElementorExtension\\Managers\\BaseManager' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Managers/BaseManager.php',
         'Arts\\ElementorExtension\\Managers\\Categories' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Managers/Categories.php',
         'Arts\\ElementorExtension\\Managers\\Editor' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Managers/Editor.php',
@@ -87,6 +96,7 @@ class ComposerStaticInit48920089d6c6d5b40db94feb8aefd091
         'Arts\\Utilities\\Traits\\Strings' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Strings.php',
         'Arts\\Utilities\\Traits\\Taxonomies' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Taxonomies.php',
         'Arts\\Utilities\\Traits\\Theme' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Theme.php',
+        'Arts\\Utilities\\Traits\\TypeGuards' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/TypeGuards.php',
         'Arts\\Utilities\\Traits\\URL' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/URL.php',
         'Arts\\Utilities\\Traits\\WooCommerce' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/WooCommerce.php',
         'Arts\\Utilities\\Utilities' => __DIR__ . '/..' . '/arts/utilities/src/php/Utilities.php',
@@ -96,9 +106,9 @@ class ComposerStaticInit48920089d6c6d5b40db94feb8aefd091
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit48920089d6c6d5b40db94feb8aefd091::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit48920089d6c6d5b40db94feb8aefd091::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit48920089d6c6d5b40db94feb8aefd091::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc::$classMap;
 
         }, null, ClassLoader::class);
     }

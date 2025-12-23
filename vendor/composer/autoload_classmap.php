@@ -6,6 +6,10 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
+    'Arts\\Base\\Containers\\ManagersContainer' => $vendorDir . '/arts/base/src/php/Containers/ManagersContainer.php',
+    'Arts\\Base\\Managers\\BaseManager' => $vendorDir . '/arts/base/src/php/Managers/BaseManager.php',
+    'Arts\\Base\\Plugins\\BasePlugin' => $vendorDir . '/arts/base/src/php/Plugins/BasePlugin.php',
+    'Arts\\ElementorExtension\\Containers\\ManagersContainer' => $vendorDir . '/arts/elementor-extension/src/php/Containers/ManagersContainer.php',
     'Arts\\ElementorExtension\\Managers\\BaseManager' => $vendorDir . '/arts/elementor-extension/src/php/Managers/BaseManager.php',
     'Arts\\ElementorExtension\\Managers\\Categories' => $vendorDir . '/arts/elementor-extension/src/php/Managers/Categories.php',
     'Arts\\ElementorExtension\\Managers\\Editor' => $vendorDir . '/arts/elementor-extension/src/php/Managers/Editor.php',
@@ -62,6 +66,7 @@ return array(
     'Arts\\Utilities\\Traits\\Strings' => $vendorDir . '/arts/utilities/src/php/Traits/Strings.php',
     'Arts\\Utilities\\Traits\\Taxonomies' => $vendorDir . '/arts/utilities/src/php/Traits/Taxonomies.php',
     'Arts\\Utilities\\Traits\\Theme' => $vendorDir . '/arts/utilities/src/php/Traits/Theme.php',
+    'Arts\\Utilities\\Traits\\TypeGuards' => $vendorDir . '/arts/utilities/src/php/Traits/TypeGuards.php',
     'Arts\\Utilities\\Traits\\URL' => $vendorDir . '/arts/utilities/src/php/Traits/URL.php',
     'Arts\\Utilities\\Traits\\WooCommerce' => $vendorDir . '/arts/utilities/src/php/Traits/WooCommerce.php',
     'Arts\\Utilities\\Utilities' => $vendorDir . '/arts/utilities/src/php/Utilities.php',

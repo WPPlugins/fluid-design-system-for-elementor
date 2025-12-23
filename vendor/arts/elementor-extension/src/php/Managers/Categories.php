@@ -6,7 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly.
 }
 
-use \Elementor\Elements_Manager;
+use Elementor\Elements_Manager;
 
 /**
  * Class Categories
@@ -17,12 +17,18 @@ class Categories extends BaseManager {
 	/**
 	 * The categories for the widgets.
 	 *
-	 * @var array
+	 * @var array<int, array{name: string, title: string, icon?: string}>
 	 */
 	public $categories = array();
 
-	protected function apply_filters() {
-		$this->categories = apply_filters( 'arts/elementor_extension/widgets/categories', $this->categories );
+	protected function apply_filters(): void {
+		/**
+		 * @var array<int, array{name: string, title: string, icon?: string}> $filtered
+		 */
+		$filtered = apply_filters( 'arts/elementor_extension/widgets/categories', $this->categories );
+		if ( is_array( $filtered ) ) {
+			$this->categories = $filtered;
+		}
 	}
 
 	/**

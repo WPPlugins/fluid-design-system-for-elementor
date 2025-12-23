@@ -6,11 +6,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-use \Elementor\Widget_Base;
-use \Elementor\Controls_Manager;
-use \Elementor\Repeater;
-use \Elementor\Utils;
-use \Arts\Utilities\Utilities;
+use Elementor\Widget_Base;
+use Elementor\Controls_Manager;
+use Elementor\Repeater;
+use Elementor\Utils;
+use Arts\Utilities\Utilities;
 
 abstract class BaseWidget extends Widget_Base {
 	use Traits\Preloads;
@@ -19,14 +19,14 @@ abstract class BaseWidget extends Widget_Base {
 	/**
 	 * Instances of the class.
 	 *
-	 * @var array
+	 * @var array<class-string, static>
 	 */
 	private static $instances = array();
 
 	/**
 	 * Static fields
 	 *
-	 * @var array
+	 * @var array<int, string>
 	 */
 	protected $data_static_fields = array(
 		'title',
@@ -42,24 +42,27 @@ abstract class BaseWidget extends Widget_Base {
 	/**
 	 * Allowed HTML tags for wp_kses.
 	 *
-	 * @var array
+	 * @var array<string, array<string, bool|string>>
 	 */
 	public static $allowed_html = array();
 
 	/**
 	 * Get the instance of this class.
 	 *
-	 * @return object The instance of this class.
+	 * @return static The instance of this class.
 	 */
 	public static function instance() {
 		$cls = static::class;
 
 		if ( ! isset( self::$instances[ $cls ] ) ) {
+			/** @phpstan-ignore-next-line */
 			self::$instances[ $cls ] = new static();
 		}
 
 		if ( is_null( self::$allowed_html ) ) {
-			self::$allowed_html = wp_kses_allowed_html( 'post' );
+			/** @var array<string, array<string, bool|string>> $allowed_html */
+			$allowed_html       = wp_kses_allowed_html( 'post' );
+			self::$allowed_html = $allowed_html;
 		}
 
 		return self::$instances[ $cls ];
@@ -75,12 +78,12 @@ abstract class BaseWidget extends Widget_Base {
 		$this->add_custom_actions();
 	}
 
-	public function add_init_action() {
+	public function add_init_action(): void {
 		$this->add_wpml_compatibility();
 		$this->add_custom_init_actions();
 	}
 
-	public function add_custom_init_actions() {
+	public function add_custom_init_actions(): void {
 		// Override this method in the widget class
 	}
 
@@ -127,10 +130,31 @@ abstract class BaseWidget extends Widget_Base {
 	/**
 	 * Get widget categories.
 	 *
-	 * @return array The widget categories.
+	 * @return array<int, string> The widget categories.
 	 */
-	public function get_categories() {
+	public function get_categories(): array {
 		return array( 'custom-category' );
+	}
+
+	/**
+	 * Get current skin ID.
+	 *
+	 * @return string The current skin ID.
+	 */
+	public function get_current_skin_id() {
+		return parent::get_current_skin_id();
+	}
+
+	/**
+	 * Get repeater setting key.
+	 *
+	 * @param string $setting_key  The setting key.
+	 * @param string $repeater_key The repeater key.
+	 * @param int    $index        The item index.
+	 * @return string The unique setting key.
+	 */
+	public function get_repeater_setting_key( $setting_key, $repeater_key, $index ) {
+		return parent::get_repeater_setting_key( $setting_key, $repeater_key, $index );
 	}
 
 	/**
@@ -158,13 +182,13 @@ abstract class BaseWidget extends Widget_Base {
 	 *
 	 * This method initializes and returns the repeater controls based on the static fields set.
 	 *
-	 * @return array Repeater controls.
+	 * @return array<string, mixed> Repeater controls.
 	 */
-	protected function get_static_fields_repeater_controls() {
+	protected function get_static_fields_repeater_controls(): array {
 		$repeater   = new Repeater();
 		$fields_set = $this->data_static_fields;
 
-		if ( in_array( 'title', $fields_set ) ) {
+		if ( in_array( 'title', $fields_set, true ) ) {
 			$repeater->add_control(
 				'title',
 				array(
@@ -176,7 +200,7 @@ abstract class BaseWidget extends Widget_Base {
 			);
 		}
 
-		if ( in_array( 'date', $fields_set ) ) {
+		if ( in_array( 'date', $fields_set, true ) ) {
 			$repeater->add_control(
 				'date',
 				array(
@@ -192,7 +216,7 @@ abstract class BaseWidget extends Widget_Base {
 			);
 		}
 
-		if ( in_array( 'category', $fields_set ) ) {
+		if ( in_array( 'category', $fields_set, true ) ) {
 			$repeater->add_control(
 				'category',
 				array(
@@ -204,7 +228,7 @@ abstract class BaseWidget extends Widget_Base {
 			);
 		}
 
-		if ( in_array( 'year', $fields_set ) ) {
+		if ( in_array( 'year', $fields_set, true ) ) {
 			$repeater->add_control(
 				'year',
 				array(
@@ -216,7 +240,7 @@ abstract class BaseWidget extends Widget_Base {
 			);
 		}
 
-		if ( in_array( 'description', $fields_set ) ) {
+		if ( in_array( 'description', $fields_set, true ) ) {
 			$repeater->add_control(
 				'description',
 				array(
@@ -228,7 +252,7 @@ abstract class BaseWidget extends Widget_Base {
 			);
 		}
 
-		if ( in_array( 'link', $fields_set ) ) {
+		if ( in_array( 'link', $fields_set, true ) ) {
 			$repeater->add_control(
 				'link',
 				array(
@@ -249,7 +273,7 @@ abstract class BaseWidget extends Widget_Base {
 			);
 		}
 
-		if ( in_array( 'image', $fields_set ) ) {
+		if ( in_array( 'image', $fields_set, true ) ) {
 			$repeater->add_control(
 				'image',
 				array(
@@ -263,7 +287,7 @@ abstract class BaseWidget extends Widget_Base {
 			);
 		}
 
-		if ( in_array( 'secondary_image', $fields_set ) ) {
+		if ( in_array( 'secondary_image', $fields_set, true ) ) {
 			$repeater->add_control(
 				'secondary_image',
 				array(
@@ -277,7 +301,7 @@ abstract class BaseWidget extends Widget_Base {
 			);
 		}
 
-		if ( in_array( 'video', $fields_set ) ) {
+		if ( in_array( 'video', $fields_set, true ) ) {
 			$repeater->add_control(
 				'video',
 				array(
@@ -310,7 +334,9 @@ abstract class BaseWidget extends Widget_Base {
 			);
 		}
 
-		return $repeater->get_controls();
+		/** @var array<string, mixed> $controls */
+		$controls = $repeater->get_controls();
+		return $controls;
 	}
 
 	/**
@@ -324,7 +350,8 @@ abstract class BaseWidget extends Widget_Base {
 	 */
 	public function get_option_value( $option, $group_control_prefix = '', $return_size = true ) {
 		$settings = $this->get_settings_for_display();
-		$setting  = $group_control_prefix . $option;
+		assert( is_array( $settings ) );
+		$setting = $group_control_prefix . $option;
 
 		if ( array_key_exists( $setting, $settings ) ) {
 			if ( $return_size && is_array( $settings[ $setting ] ) && array_key_exists( 'size', $settings[ $setting ] ) ) {
@@ -352,36 +379,40 @@ abstract class BaseWidget extends Widget_Base {
 	/**
 	 * Register the widget controls under `Content` tab.
 	 *
+	 * @param string $tab The tab ID.
 	 * @return void
 	 */
-	protected function register_controls_content( $tab ) {
+	protected function register_controls_content( string $tab ): void {
 		// Override this method in the widget class
 	}
 
 	/**
 	 * Register the widget controls under `Settings` tab.
 	 *
+	 * @param string $tab The tab ID.
 	 * @return void
 	 */
-	protected function register_controls_settings( $tab ) {
+	protected function register_controls_settings( string $tab ): void {
 		// Override this method in the widget class
 	}
 
 	/**
 	 * Register the widget controls under `Layout` tab.
 	 *
+	 * @param string $tab The tab ID.
 	 * @return void
 	 */
-	protected function register_controls_layout( $tab ) {
+	protected function register_controls_layout( string $tab ): void {
 		// Override this method in the widget class
 	}
 
 	/**
 	 * Register the widget controls under `Style` tab.
 	 *
+	 * @param string $tab The tab ID.
 	 * @return void
 	 */
-	protected function register_controls_style( $tab ) {
+	protected function register_controls_style( string $tab ): void {
 		// Override this method in the widget class
 	}
 
@@ -402,7 +433,7 @@ abstract class BaseWidget extends Widget_Base {
 	 *
 	 * @param string $text The text to be sanitized and echoed.
 	 */
-	public static function wp_kses_e( $text ) {
+	public static function wp_kses_e( string $text ): void {
 		echo wp_kses( $text, static::$allowed_html );
 	}
 }

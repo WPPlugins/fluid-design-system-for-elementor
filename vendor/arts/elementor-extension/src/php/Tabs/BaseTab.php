@@ -6,9 +6,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
 
-use \Elementor\Core\Kits\Documents\Tabs\Tab_Base;
-use \Elementor\Core\Base\Document;
-use \Elementor\Controls_Manager;
+use Elementor\Core\Kits\Documents\Tabs\Tab_Base;
+use Elementor\Core\Base\Document;
+use Elementor\Controls_Manager;
 
 abstract class BaseTab extends Tab_Base {
 	/**
@@ -32,7 +32,7 @@ abstract class BaseTab extends Tab_Base {
 	/**
 	 * List of controls that will be available for adding the change callback in the Elementor editor.
 	 *
-	 * @var array
+	 * @var array<int, string>
 	 */
 	const EDITOR_CHANGE_CALLBACK_CONTROLS = array();
 
@@ -93,11 +93,11 @@ abstract class BaseTab extends Tab_Base {
 		$this->after_register_tab();
 	}
 
-	protected function before_register_tab() {
+	protected function before_register_tab(): void {
 		// Action to be performed before registering the tab.
 	}
 
-	protected function after_register_tab() {
+	protected function after_register_tab(): void {
 		// Action to be performed before registering the tab.
 	}
 
@@ -105,12 +105,14 @@ abstract class BaseTab extends Tab_Base {
 	 * Handle the save action for Elementor settings and syncs the data to the database.
 	 * This method is called when the user clicks the "Save & Close" button in the Elementor settings.
 	 *
-	 * @param array $data The data to be saved.
+	 * @param array<string, mixed> $data The data to be saved.
 	 *
-	 * @return array $data The data to be saved.
+	 * @return array<string, mixed> $data The data to be saved.
 	 */
-	public function before_save( $data ) {
-		if ( ! isset( $data['settings'] ) || ( isset( $data['settings']['post_status'] ) && Document::STATUS_PUBLISH !== $data['settings']['post_status'] ) ) {
+	public function before_save( array $data ): array {
+		if ( ! isset( $data['settings'] ) ||
+			! is_array( $data['settings'] ) ||
+			( isset( $data['settings']['post_status'] ) && Document::STATUS_PUBLISH !== $data['settings']['post_status'] ) ) {
 			return $data;
 		}
 
@@ -118,12 +120,14 @@ abstract class BaseTab extends Tab_Base {
 			$current_tab_controls = $this->get_current_tab_controls();
 
 			if ( ! empty( $current_tab_controls ) ) {
-				$settings = $this->parent->get_active_settings( $this->parent->get_settings(), $current_tab_controls );
+				$parent_settings = $this->parent->get_settings();
+				assert( is_array( $parent_settings ) );
+				$settings = $this->parent->get_active_settings( $parent_settings, $current_tab_controls );
 
 				foreach ( $current_tab_controls as $control ) {
 					$save_method = $this->get_control_save_method( $control );
 
-					if ( ! $save_method || ! isset( $control['name'] ) ) {
+					if ( ! $save_method || ! isset( $control['name'] ) || ! is_string( $control['name'] ) ) {
 						continue;
 					}
 
@@ -141,11 +145,11 @@ abstract class BaseTab extends Tab_Base {
 	/**
 	 * Get the method to save the control value.
 	 *
-	 * @param array $control The control data.
+	 * @param array<string, mixed> $control The control data.
 	 *
 	 * @return string|false The save method ("option") or false if no saving needed.
 	 */
-	private function get_control_save_method( $control ) {
+	private function get_control_save_method( array $control ) {
 		if ( ! isset( $control['save_db'] ) ) {
 			return false;
 		}
@@ -160,13 +164,19 @@ abstract class BaseTab extends Tab_Base {
 	/**
 	 * Get the value for a control.
 	 *
-	 * @param array $data    The data containing settings.
-	 * @param array $control The control data.
+	 * @param array<string, mixed> $data    The data containing settings.
+	 * @param array<string, mixed> $control The control data.
 	 *
 	 * @return mixed The control value.
 	 */
-	private function get_control_value( $data, $control ) {
-		if ( isset( $data['settings'][ $control['name'] ] ) ) {
+	private function get_control_value( array $data, array $control ) {
+		if ( ! isset( $control['name'] ) || ! is_string( $control['name'] ) ) {
+			return isset( $control['default'] ) ? $control['default'] : '';
+		}
+
+		if ( isset( $data['settings'] ) &&
+			is_array( $data['settings'] ) &&
+			isset( $data['settings'][ $control['name'] ] ) ) {
 			return $data['settings'][ $control['name'] ];
 		} elseif ( isset( $control['default'] ) ) {
 			return $control['default'];
@@ -182,7 +192,7 @@ abstract class BaseTab extends Tab_Base {
 	 * @param mixed  $value       The value to save.
 	 * @param string $save_method The method to use for saving ("option").
 	 */
-	private function save_control_value( $key, $value, $save_method ) {
+	private function save_control_value( string $key, $value, string $save_method ): void {
 		if ( $save_method === 'option' ) {
 			update_option( $key, $value );
 		}
@@ -191,14 +201,27 @@ abstract class BaseTab extends Tab_Base {
 	/**
 	 * Get the controls registered in the current tab.
 	 *
-	 * @return array The array of controls.
+	 * @return array<int, array<string, mixed>> The array of controls.
 	 */
-	private function get_current_tab_controls() {
-		$controls             = $this->parent->get_controls();
+	private function get_current_tab_controls(): array {
+		$controls = $this->parent->get_controls();
+		/** @var array<int, array<string, mixed>> $current_tab_controls */
 		$current_tab_controls = array();
 
+		if ( ! is_array( $controls ) ) {
+			return $current_tab_controls;
+		}
+
 		foreach ( $controls as $control ) {
-			if ( isset( $control['tab'] ) && $control['tab'] === $this->get_id() && in_array( $control['type'], self::SYNC_CONTROL_TYPES, true ) ) {
+			if ( ! is_array( $control ) ) {
+				continue;
+			}
+
+			if ( isset( $control['tab'] ) &&
+				$control['tab'] === $this->get_id() &&
+				isset( $control['type'] ) &&
+				in_array( $control['type'], self::SYNC_CONTROL_TYPES, true ) ) {
+				/** @var array<string, mixed> $control */
 				$current_tab_controls[] = $control;
 			}
 		}
@@ -268,8 +291,7 @@ abstract class BaseTab extends Tab_Base {
 				'raw'             => sprintf(
 					'%1$s <a href="javascript: $e.run( \'document/save/default\' ).then(() => { $e.run( \'preview/reload\' ) });">%2$s</a>',
 					esc_html__( 'To preview changes please click', 'arts-elementor-extension' ),
-					esc_html__( 'Save and Reload', 'arts-elementor-extension' ),
-					'',
+					esc_html__( 'Save and Reload', 'arts-elementor-extension' )
 				),
 				'content_classes' => 'elementor-panel-alert elementor-panel-alert-info',
 			)
