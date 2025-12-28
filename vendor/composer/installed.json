@@ -59,12 +59,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/artkrsk/arts-elementor-extension.git",
-                "reference": "1b5ca0814f1c567caa6f9b94e5ee8f608a940510"
+                "reference": "14d859c2f9d6617e0b10342df80c266e6c333ac3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/artkrsk/arts-elementor-extension/zipball/1b5ca0814f1c567caa6f9b94e5ee8f608a940510",
-                "reference": "1b5ca0814f1c567caa6f9b94e5ee8f608a940510",
+                "url": "https://api.github.com/repos/artkrsk/arts-elementor-extension/zipball/14d859c2f9d6617e0b10342df80c266e6c333ac3",
+                "reference": "14d859c2f9d6617e0b10342df80c266e6c333ac3",
                 "shasum": ""
             },
             "require": {
@@ -85,7 +85,7 @@
                 "wp-coding-standards/wpcs": "^3.0",
                 "yoast/phpunit-polyfills": "^4.0"
             },
-            "time": "2025-12-23T01:41:55+00:00",
+            "time": "2025-12-23T07:23:46+00:00",
             "default-branch": true,
             "type": "library",
             "installation-source": "dist",
