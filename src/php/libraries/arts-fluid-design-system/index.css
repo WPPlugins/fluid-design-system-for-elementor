@@ -5,11 +5,10 @@
  * License: GPL-3.0
  * Website: https://artemsemkin.com
  * Repository: https://github.com/artkrsk/fluid-design-system-for-elementor
- * Generated on: 2025-12-28
+ * Generated on: 2025-12-29
  */
 
-.e-units-fluid input[type=text],
-.e-units-fluid input[type=number] {
+.e-units-fluid input:not(.e-fluid-inline-input) {
   display: none;
 }
 .e-units-fluid .elementor-control-fluid-selector-container {
@@ -152,4 +151,131 @@
 }
 .select2-result-fluid-spacing-formatted__size-divider:before {
   content: " ~ ";
+}
+
+.e-fluid-inline-container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  width: 100%;
+}
+.e-fluid-inline-container.e-hidden {
+  display: none;
+}
+.e-fluid-inline-container.e-fluid-loading {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.e-fluid-inline-input {
+  flex: 1;
+  min-width: 0;
+  background-color: var(--e-a-bg-default);
+  border: var(--e-a-border-bold);
+  color: var(--e-a-color-txt);
+  font-family: inherit;
+  font-size: var(--control-title-size);
+  line-height: 1.5;
+  padding: 4px 8px;
+  text-align: center;
+  transition: border-color 0.2s ease;
+  border-radius: var(--e-a-border-radius) !important;
+  border-inline-start: var(--e-a-border-bold) !important;
+  border-start-start-radius: var(--e-a-border-radius) !important;
+  border-start-end-radius: var(--e-a-border-radius) !important;
+  border-end-start-radius: var(--e-a-border-radius) !important;
+  border-end-end-radius: var(--e-a-border-radius) !important;
+}
+.e-fluid-inline-input:focus {
+  border-color: var(--e-a-border-color-bold) !important;
+  border: 1px solid var(--e-a-border-color-bold) !important;
+  outline: none;
+}
+.e-fluid-inline-input::placeholder {
+  color: var(--e-a-color-txt-muted);
+  font-style: italic;
+}
+.e-fluid-inline-input.e-fluid-inline-invalid {
+  border-color: var(--e-a-color-danger) !important;
+  background-color: var(--e-a-bg-danger-idle);
+}
+
+.e-fluid-inline-separator {
+  color: var(--e-a-color-txt-muted);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.e-fluid-save-preset {
+  flex-shrink: 0;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.e-fluid-save-preset i {
+  inset-block-start: 0%;
+  inset-inline-start: 0%;
+  position: relative;
+  transform: none;
+}
+
+.e-fluid-preset-preview {
+  background-color: var(--e-a-bg-default);
+  border: var(--e-a-border-bold);
+  border-radius: var(--e-a-border-radius);
+  color: var(--e-a-color-txt);
+  border-style: dotted;
+  font-family: monospace;
+  font-size: 12px;
+  padding: 4px 6px;
+  text-align: center;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+}
+
+.elementor-control-type-slider.e-units-fluid .e-fluid-inline-container:not(.e-hidden) {
+  margin-top: 0;
+  margin-left: 8px;
+}
+.elementor-control-type-slider.e-units-fluid .e-fluid-inline-container:not(.e-hidden) .e-fluid-inline-input {
+  line-height: 2;
+}
+
+.e-fluid-group-select {
+  width: 100%;
+  margin-top: 8px;
+  padding: 6px 10px;
+  border: var(--e-a-border-bold);
+  border-radius: var(--e-a-border-radius);
+  background-color: var(--e-a-bg-default);
+  color: var(--e-a-color-txt);
+  font-size: var(--control-title-size);
+}
+.e-fluid-group-select:focus {
+  border-color: var(--e-a-border-color-bold);
+  outline: none;
+}
+
+.e-fluid-save-preset-dialog .e-global__confirm-input-wrapper {
+  padding: 0;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.e-fluid-save-preset-dialog .e-global__confirm-input-wrapper * {
+  font-size: 12px;
+  line-height: 1.3;
+}
+.e-fluid-save-preset-dialog .e-global__confirm-input-wrapper input {
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0;
+  padding-bottom: 4px;
+  border-radius: 0;
+  border-bottom: var(--e-a-border-bold);
+  line-height: 1.6;
 }
