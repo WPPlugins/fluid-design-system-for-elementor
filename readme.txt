@@ -4,7 +4,7 @@ Tags: typography, spacing, responsive, fluid, elementor
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 8.0
-Stable tag: 2.0.0
+Stable tag: 2.0.1
 license: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0
 Text Domain: fluid-design-system-for-elementor
@@ -20,6 +20,8 @@ Create fluid typography & spacing presets natively in Elementor — no CSS clamp
 Fluid Design System for Elementor is a small yet powerful add-on that brings fluid typography and spacing presets directly into Elementor's interface — helping you create fully responsive designs that scale naturally across every screen size, from tiny phones to ultra-wide desktops.
 
 🎯 *Think of it like color presets — but for padding, font sizes, and layout gaps.*
+
+🎥 **[Video Tutorials](https://artkrsk.github.io/fluid-design-system-for-elementor/guide)**
 
 With just a few clicks, you can:
 - Define minimum and maximum values for typography or spacing.
@@ -193,6 +195,9 @@ The plugin uses the CSS `clamp()` function, which is supported by all modern bro
 5. Applying fluid unit for "gaps" control
 
 == Changelog ==
+
+= 2.0.1 =
+* fixed: custom fluid values now sync correctly when dimensions are linked
 
 = 2.0.0 =
 * added: set fluid values directly in controls ("20px ~ 100px") without visiting Site Settings
