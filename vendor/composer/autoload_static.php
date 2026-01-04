@@ -74,6 +74,7 @@ class ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc
         'Arts\\FluidDesignSystem\\Managers\\Options' => __DIR__ . '/../..' . '/src/php/Managers/Options.php',
         'Arts\\FluidDesignSystem\\Managers\\Units' => __DIR__ . '/../..' . '/src/php/Managers/Units.php',
         'Arts\\FluidDesignSystem\\Plugin' => __DIR__ . '/../..' . '/src/php/Plugin.php',
+        'Arts\\FluidDesignSystem\\Services\\KitRepeaterService' => __DIR__ . '/../..' . '/src/php/Services/KitRepeaterService.php',
         'Arts\\Utilities\\Traits\\ACF' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/ACF.php',
         'Arts\\Utilities\\Traits\\Blog' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Blog.php',
         'Arts\\Utilities\\Traits\\Conditions' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Conditions.php',

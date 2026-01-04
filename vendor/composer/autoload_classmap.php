@@ -44,6 +44,7 @@ return array(
     'Arts\\FluidDesignSystem\\Managers\\Options' => $baseDir . '/src/php/Managers/Options.php',
     'Arts\\FluidDesignSystem\\Managers\\Units' => $baseDir . '/src/php/Managers/Units.php',
     'Arts\\FluidDesignSystem\\Plugin' => $baseDir . '/src/php/Plugin.php',
+    'Arts\\FluidDesignSystem\\Services\\KitRepeaterService' => $baseDir . '/src/php/Services/KitRepeaterService.php',
     'Arts\\Utilities\\Traits\\ACF' => $vendorDir . '/arts/utilities/src/php/Traits/ACF.php',
     'Arts\\Utilities\\Traits\\Blog' => $vendorDir . '/arts/utilities/src/php/Traits/Blog.php',
     'Arts\\Utilities\\Traits\\Conditions' => $vendorDir . '/arts/utilities/src/php/Traits/Conditions.php',
