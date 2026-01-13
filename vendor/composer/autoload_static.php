@@ -4,55 +4,66 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc
+class ComposerStaticInit367ceebee70bbc0f0051ec53457991ed
 {
     public static $prefixLengthsPsr4 = array (
         'A' =>
         array (
-            'Arts\\Utilities\\' => 15,
             'Arts\\FluidDesignSystem\\' => 23,
-            'Arts\\ElementorExtension\\' => 24,
-            'Arts\\Base\\' => 10,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'Arts\\Utilities\\' =>
-        array (
-            0 => __DIR__ . '/..' . '/arts/utilities/src/php',
-        ),
         'Arts\\FluidDesignSystem\\' =>
         array (
             0 => __DIR__ . '/../..' . '/src/php',
         ),
-        'Arts\\ElementorExtension\\' =>
-        array (
-            0 => __DIR__ . '/..' . '/arts/elementor-extension/src/php',
-        ),
-        'Arts\\Base\\' =>
-        array (
-            0 => __DIR__ . '/..' . '/arts/base/src/php',
-        ),
     );
 
     public static $classMap = array (
-        'Arts\\Base\\Containers\\ManagersContainer' => __DIR__ . '/..' . '/arts/base/src/php/Containers/ManagersContainer.php',
-        'Arts\\Base\\Managers\\BaseManager' => __DIR__ . '/..' . '/arts/base/src/php/Managers/BaseManager.php',
-        'Arts\\Base\\Plugins\\BasePlugin' => __DIR__ . '/..' . '/arts/base/src/php/Plugins/BasePlugin.php',
-        'Arts\\ElementorExtension\\Containers\\ManagersContainer' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Containers/ManagersContainer.php',
-        'Arts\\ElementorExtension\\Managers\\BaseManager' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Managers/BaseManager.php',
-        'Arts\\ElementorExtension\\Managers\\Categories' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Managers/Categories.php',
-        'Arts\\ElementorExtension\\Managers\\Editor' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Managers/Editor.php',
-        'Arts\\ElementorExtension\\Managers\\Tabs' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Managers/Tabs.php',
-        'Arts\\ElementorExtension\\Managers\\Widgets' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Managers/Widgets.php',
-        'Arts\\ElementorExtension\\Plugin' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Plugin.php',
-        'Arts\\ElementorExtension\\Plugins\\BaseManager' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Plugins/BaseManager.php',
-        'Arts\\ElementorExtension\\Plugins\\BasePlugin' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Plugins/BasePlugin.php',
-        'Arts\\ElementorExtension\\Tabs\\BaseTab' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Tabs/BaseTab.php',
-        'Arts\\ElementorExtension\\Widgets\\BaseSkin' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Widgets/BaseSkin.php',
-        'Arts\\ElementorExtension\\Widgets\\BaseWidget' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Widgets/BaseWidget.php',
-        'Arts\\ElementorExtension\\Widgets\\Traits\\Preloads' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Widgets/Traits/Preloads.php',
-        'Arts\\ElementorExtension\\Widgets\\Traits\\WPML' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Widgets/Traits/WPML.php',
+        'ArtsFluidDS\\Arts\\Base\\Containers\\ManagersContainer' => __DIR__ . '/../..' . '/vendor-prefixed/arts/base/src/php/Containers/ManagersContainer.php',
+        'ArtsFluidDS\\Arts\\Base\\Managers\\BaseManager' => __DIR__ . '/../..' . '/vendor-prefixed/arts/base/src/php/Managers/BaseManager.php',
+        'ArtsFluidDS\\Arts\\Base\\Plugins\\BasePlugin' => __DIR__ . '/../..' . '/vendor-prefixed/arts/base/src/php/Plugins/BasePlugin.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Containers\\ManagersContainer' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Containers/ManagersContainer.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Managers\\BaseManager' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Managers/BaseManager.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Managers\\Categories' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Managers/Categories.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Managers\\Editor' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Managers/Editor.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Managers\\Tabs' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Managers/Tabs.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Managers\\Widgets' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Managers/Widgets.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Plugin' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Plugin.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Plugins\\BaseManager' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Plugins/BaseManager.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Plugins\\BasePlugin' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Plugins/BasePlugin.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Tabs\\BaseTab' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Tabs/BaseTab.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Widgets\\BaseSkin' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Widgets/BaseSkin.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Widgets\\BaseWidget' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Widgets/BaseWidget.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Widgets\\Traits\\Preloads' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Widgets/Traits/Preloads.php',
+        'ArtsFluidDS\\Arts\\ElementorExtension\\Widgets\\Traits\\WPML' => __DIR__ . '/../..' . '/vendor-prefixed/arts/elementor-extension/src/php/Widgets/Traits/WPML.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\ACF' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/ACF.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Blog' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Blog.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Conditions' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Conditions.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\ContactForm7' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/ContactForm7.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Elementor' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Elementor.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Elementor\\Controls' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Elementor/Controls.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Elementor\\Document' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Elementor/Document.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Elementor\\Kit' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Elementor/Kit.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Elementor\\Plugin' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Elementor/Plugin.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Elementor\\ResponsiveControls' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Elementor/ResponsiveControls.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Elementor\\ThemeBuilder' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Elementor/ThemeBuilder.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Fonts' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Fonts.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Frontend' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Frontend.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Images' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Images.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\LoopedPosts' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/LoopedPosts.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Markup' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Markup.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Plugin' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Plugin.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Query' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Query.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Shortcodes' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Shortcodes.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Strings' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Strings.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Taxonomies' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Taxonomies.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\Theme' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/Theme.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\TypeGuards' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/TypeGuards.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\URL' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/URL.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Traits\\WooCommerce' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/WooCommerce.php',
+        'ArtsFluidDS\\Arts\\Utilities\\Utilities' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Utilities.php',
         'Arts\\FluidDesignSystem\\Base\\Manager' => __DIR__ . '/../..' . '/src/php/Base/Manager.php',
         'Arts\\FluidDesignSystem\\Base\\ManagersContainer' => __DIR__ . '/../..' . '/src/php/Base/ManagersContainer.php',
         'Arts\\FluidDesignSystem\\Base\\Plugin' => __DIR__ . '/../..' . '/src/php/Base/Plugin.php',
@@ -75,41 +86,15 @@ class ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc
         'Arts\\FluidDesignSystem\\Managers\\Units' => __DIR__ . '/../..' . '/src/php/Managers/Units.php',
         'Arts\\FluidDesignSystem\\Plugin' => __DIR__ . '/../..' . '/src/php/Plugin.php',
         'Arts\\FluidDesignSystem\\Services\\KitRepeaterService' => __DIR__ . '/../..' . '/src/php/Services/KitRepeaterService.php',
-        'Arts\\Utilities\\Traits\\ACF' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/ACF.php',
-        'Arts\\Utilities\\Traits\\Blog' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Blog.php',
-        'Arts\\Utilities\\Traits\\Conditions' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Conditions.php',
-        'Arts\\Utilities\\Traits\\ContactForm7' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/ContactForm7.php',
-        'Arts\\Utilities\\Traits\\Elementor' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor.php',
-        'Arts\\Utilities\\Traits\\Elementor\\Controls' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor/Controls.php',
-        'Arts\\Utilities\\Traits\\Elementor\\Document' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor/Document.php',
-        'Arts\\Utilities\\Traits\\Elementor\\Kit' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor/Kit.php',
-        'Arts\\Utilities\\Traits\\Elementor\\Plugin' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor/Plugin.php',
-        'Arts\\Utilities\\Traits\\Elementor\\ResponsiveControls' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor/ResponsiveControls.php',
-        'Arts\\Utilities\\Traits\\Elementor\\ThemeBuilder' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Elementor/ThemeBuilder.php',
-        'Arts\\Utilities\\Traits\\Fonts' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Fonts.php',
-        'Arts\\Utilities\\Traits\\Frontend' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Frontend.php',
-        'Arts\\Utilities\\Traits\\Images' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Images.php',
-        'Arts\\Utilities\\Traits\\LoopedPosts' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/LoopedPosts.php',
-        'Arts\\Utilities\\Traits\\Markup' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Markup.php',
-        'Arts\\Utilities\\Traits\\Plugin' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Plugin.php',
-        'Arts\\Utilities\\Traits\\Query' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Query.php',
-        'Arts\\Utilities\\Traits\\Shortcodes' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Shortcodes.php',
-        'Arts\\Utilities\\Traits\\Strings' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Strings.php',
-        'Arts\\Utilities\\Traits\\Taxonomies' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Taxonomies.php',
-        'Arts\\Utilities\\Traits\\Theme' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/Theme.php',
-        'Arts\\Utilities\\Traits\\TypeGuards' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/TypeGuards.php',
-        'Arts\\Utilities\\Traits\\URL' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/URL.php',
-        'Arts\\Utilities\\Traits\\WooCommerce' => __DIR__ . '/..' . '/arts/utilities/src/php/Traits/WooCommerce.php',
-        'Arts\\Utilities\\Utilities' => __DIR__ . '/..' . '/arts/utilities/src/php/Utilities.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit19472ebf6aa2971f6123a85add8b6cdc::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit367ceebee70bbc0f0051ec53457991ed::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit367ceebee70bbc0f0051ec53457991ed::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit367ceebee70bbc0f0051ec53457991ed::$classMap;
 
         }, null, ClassLoader::class);
     }

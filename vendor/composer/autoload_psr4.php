@@ -6,8 +6,5 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'Arts\\Utilities\\' => array($vendorDir . '/arts/utilities/src/php'),
     'Arts\\FluidDesignSystem\\' => array($baseDir . '/src/php'),
-    'Arts\\ElementorExtension\\' => array($vendorDir . '/arts/elementor-extension/src/php'),
-    'Arts\\Base\\' => array($vendorDir . '/arts/base/src/php'),
 );

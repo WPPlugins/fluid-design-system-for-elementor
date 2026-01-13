@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Fluid Design System for Elementor
  * Description: Provides comprehensive fluid spacing and typography system for Elementor for smoother and consistent responsive design
- * Version: 2.1.0
+ * Version: 2.2.0
  * Author: Artem Semkin
  * Author URI: https://artemsemkin.com
  * License: GPLv3
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 require_once __DIR__ . '/vendor/autoload.php';
 
-use Arts\Utilities\Utilities;
+use ArtsFluidDS\Arts\Utilities\Utilities;
 use Arts\FluidDesignSystem\Plugin;
 
 define( 'ARTS_FLUID_DS_PLUGIN_FILE', __FILE__ );
