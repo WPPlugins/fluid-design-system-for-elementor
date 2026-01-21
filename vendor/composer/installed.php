@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'arts/fluid-design-system',
-        'pretty_version' => 'v2.2.0',
-        'version' => '2.2.0.0',
-        'reference' => '9e91c9feb82e3b8aaf71a641e3232ebc13e5c0bb',
+        'pretty_version' => 'v2.2.1',
+        'version' => '2.2.1.0',
+        'reference' => '5cad28a6786dc104d971e6d9440203d26d9f5643',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -22,7 +22,7 @@
         'arts/elementor-extension' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '44a35b885dcf9779503b7006a8ff588bd4ffd160',
+            'reference' => '1200bd47db20972d50d2b7791af7dc4074e19a6d',
             'type' => 'library',
             'install_path' => __DIR__ . '/../arts/elementor-extension',
             'aliases' => array(
@@ -31,18 +31,18 @@
             'dev_requirement' => false,
         ),
         'arts/elementor-stubs' => array(
-            'pretty_version' => 'v3.34.0.4',
-            'version' => '3.34.0.4',
-            'reference' => 'a471e08e25a4d4b713e481d0b2e300c34182ca8d',
+            'pretty_version' => 'v3.34.1',
+            'version' => '3.34.1.0',
+            'reference' => '705f2a1f93911bf7b550600f5b343b2e6277e254',
             'type' => 'library',
             'install_path' => __DIR__ . '/../arts/elementor-stubs',
             'aliases' => array(),
             'dev_requirement' => true,
         ),
         'arts/fluid-design-system' => array(
-            'pretty_version' => 'v2.2.0',
-            'version' => '2.2.0.0',
-            'reference' => '9e91c9feb82e3b8aaf71a641e3232ebc13e5c0bb',
+            'pretty_version' => 'v2.2.1',
+            'version' => '2.2.1.0',
+            'reference' => '5cad28a6786dc104d971e6d9440203d26d9f5643',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -51,7 +51,7 @@
         'arts/utilities' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '25bc7c080c82c6d942691e242310dd4f7c42bd7d',
+            'reference' => 'fb9e7d657bccdaeebe1a1313e4798ba97ee35ed2',
             'type' => 'library',
             'install_path' => __DIR__ . '/../arts/utilities',
             'aliases' => array(
@@ -399,9 +399,9 @@
             'dev_requirement' => true,
         ),
         'phpstan/phpstan' => array(
-            'pretty_version' => '2.1.33',
-            'version' => '2.1.33.0',
-            'reference' => '9e800e6bee7d5bd02784d4c6069b48032d16224f',
+            'pretty_version' => '2.1.36',
+            'version' => '2.1.36.0',
+            'reference' => '2132e5e2361d11d40af4c17faa16f043269a4cf3',
             'type' => 'library',
             'install_path' => __DIR__ . '/../phpstan/phpstan',
             'aliases' => array(),
@@ -717,9 +717,9 @@
             'dev_requirement' => true,
         ),
         'webmozart/assert' => array(
-            'pretty_version' => '2.1.1',
-            'version' => '2.1.1.0',
-            'reference' => 'bdbabc199a7ba9965484e4725d66170e5711323b',
+            'pretty_version' => '2.1.2',
+            'version' => '2.1.2.0',
+            'reference' => 'ce6a2f100c404b2d32a1dd1270f9b59ad4f57649',
             'type' => 'library',
             'install_path' => __DIR__ . '/../webmozart/assert',
             'aliases' => array(),

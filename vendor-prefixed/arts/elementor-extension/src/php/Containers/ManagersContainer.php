@@ -2,7 +2,7 @@
 /**
  * @license MIT
  *
- * Modified by Artem Semkin on 13-January-2026 using {@see https://github.com/BrianHenryIE/strauss}.
+ * Modified by Artem Semkin on 21-January-2026 using {@see https://github.com/BrianHenryIE/strauss}.
  */
 
 namespace ArtsFluidDS\Arts\ElementorExtension\Containers;
