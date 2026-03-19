@@ -2,7 +2,7 @@
 /**
  * @license MIT
  *
- * Modified by Artem Semkin on 21-January-2026 using {@see https://github.com/BrianHenryIE/strauss}.
+ * Modified by Artem Semkin on 19-March-2026 using {@see https://github.com/BrianHenryIE/strauss}.
  */
 
 namespace ArtsFluidDS\Arts\ElementorExtension\Managers;
@@ -59,7 +59,10 @@ class Tabs extends BaseManager {
 			return;
 		}
 
-		$this->require_files();
+		// Only require BaseTab if it's not already declared (prevents conflicts when multiple plugins/theme use this package)
+		if ( ! class_exists( 'ArtsFluidDS\Arts\ElementorExtension\Tabs\BaseTab' ) ) {
+			$this->require_files();
+		}
 
 		foreach ( $this->tabs as $tab ) {
 			if ( isset( $tab['file'] ) && file_exists( $tab['file'] ) ) {

@@ -2,7 +2,7 @@
 /**
  * @license MIT
  *
- * Modified by Artem Semkin on 21-January-2026 using {@see https://github.com/BrianHenryIE/strauss}.
+ * Modified by Artem Semkin on 19-March-2026 using {@see https://github.com/BrianHenryIE/strauss}.
  */
 
 namespace ArtsFluidDS\Arts\ElementorExtension\Managers;
@@ -89,7 +89,10 @@ class Widgets extends BaseManager {
 			return;
 		}
 
-		$this->require_files();
+		// Only require base classes if they're not already declared (prevents conflicts when multiple plugins/theme use this package)
+		if ( ! class_exists( 'ArtsFluidDS\Arts\ElementorExtension\Widgets\BaseWidget' ) || ! class_exists( 'ArtsFluidDS\Arts\ElementorExtension\Widgets\BaseSkin' ) ) {
+			$this->require_files();
+		}
 
 		if ( ! is_array( $this->widgets ) || empty( $this->widgets ) ) {
 			return;
@@ -138,11 +141,33 @@ class Widgets extends BaseManager {
 			return '';
 		}
 
+		if ( ! isset( $GLOBALS['__arts_elementor_widget_handlers'] ) ) {
+			$GLOBALS['__arts_elementor_widget_handlers'] = array();
+		}
+
 		$handler_strings = array();
 		foreach ( $this->instances as $widget ) {
-			if ( method_exists( $widget, 'get_elementor_editor_handler_js_string' ) ) {
-				$handler_strings[] = $widget->get_elementor_editor_handler_js_string();
+			if ( ! method_exists( $widget, 'get_elementor_editor_handler_js_string' ) ) {
+				continue;
 			}
+
+			$name = method_exists( $widget, 'get_name' ) ? $widget->get_name() : '';
+
+			if ( $name && in_array( $name, $GLOBALS['__arts_elementor_widget_handlers'], true ) ) {
+				continue;
+			}
+
+			$js = $widget->get_elementor_editor_handler_js_string();
+			if ( ! empty( $js ) ) {
+				$handler_strings[] = $js;
+				if ( $name ) {
+					$GLOBALS['__arts_elementor_widget_handlers'][] = $name;
+				}
+			}
+		}
+
+		if ( empty( $handler_strings ) ) {
+			return '';
 		}
 
 		return "
