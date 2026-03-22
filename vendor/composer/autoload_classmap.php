@@ -54,6 +54,7 @@ return array(
     'Arts\\FluidDesignSystem\\Base\\Plugin' => $baseDir . '/src/php/Base/Plugin.php',
     'Arts\\FluidDesignSystem\\Elementor\\Tabs\\FluidTypographySpacing' => $baseDir . '/src/php/Elementor/Tabs/FluidTypographySpacing.php',
     'Arts\\FluidDesignSystem\\Elementor\\Units\\Fluid\\Module' => $baseDir . '/src/php/Elementor/Units/Fluid/Module.php',
+    'Arts\\FluidDesignSystem\\Managers\\Abilities' => $baseDir . '/src/php/Managers/Abilities.php',
     'Arts\\FluidDesignSystem\\Managers\\Admin\\Frontend' => $baseDir . '/src/php/Managers/Admin/Frontend.php',
     'Arts\\FluidDesignSystem\\Managers\\Admin\\Page' => $baseDir . '/src/php/Managers/Admin/Page.php',
     'Arts\\FluidDesignSystem\\Managers\\Admin\\Tabs\\Groups\\AJAX' => $baseDir . '/src/php/Managers/Admin/Tabs/Groups/AJAX.php',

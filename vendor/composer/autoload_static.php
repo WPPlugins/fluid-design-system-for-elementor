@@ -69,6 +69,7 @@ class ComposerStaticInit80cbd5b51ea94b4c0737cf70fcef13b9
         'Arts\\FluidDesignSystem\\Base\\Plugin' => __DIR__ . '/../..' . '/src/php/Base/Plugin.php',
         'Arts\\FluidDesignSystem\\Elementor\\Tabs\\FluidTypographySpacing' => __DIR__ . '/../..' . '/src/php/Elementor/Tabs/FluidTypographySpacing.php',
         'Arts\\FluidDesignSystem\\Elementor\\Units\\Fluid\\Module' => __DIR__ . '/../..' . '/src/php/Elementor/Units/Fluid/Module.php',
+        'Arts\\FluidDesignSystem\\Managers\\Abilities' => __DIR__ . '/../..' . '/src/php/Managers/Abilities.php',
         'Arts\\FluidDesignSystem\\Managers\\Admin\\Frontend' => __DIR__ . '/../..' . '/src/php/Managers/Admin/Frontend.php',
         'Arts\\FluidDesignSystem\\Managers\\Admin\\Page' => __DIR__ . '/../..' . '/src/php/Managers/Admin/Page.php',
         'Arts\\FluidDesignSystem\\Managers\\Admin\\Tabs\\Groups\\AJAX' => __DIR__ . '/../..' . '/src/php/Managers/Admin/Tabs/Groups/AJAX.php',
