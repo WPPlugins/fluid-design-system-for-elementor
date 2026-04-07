@@ -2,7 +2,7 @@
 /**
  * @license MIT
  *
- * Modified by Artem Semkin on 22-March-2026 using {@see https://github.com/BrianHenryIE/strauss}.
+ * Modified by Artem Semkin on 07-April-2026 using {@see https://github.com/BrianHenryIE/strauss}.
  */
 
 namespace ArtsFluidDS\Arts\ElementorExtension\Plugins;
