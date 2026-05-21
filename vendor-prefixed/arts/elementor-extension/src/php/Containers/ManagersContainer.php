@@ -1,9 +1,4 @@
 <?php
-/**
- * @license MIT
- *
- * Modified by Artem Semkin on 07-April-2026 using {@see https://github.com/BrianHenryIE/strauss}.
- */
 
 namespace ArtsFluidDS\Arts\ElementorExtension\Containers;
 
@@ -12,11 +7,10 @@ use ArtsFluidDS\Arts\ElementorExtension\Managers\Categories;
 use ArtsFluidDS\Arts\ElementorExtension\Managers\Editor;
 use ArtsFluidDS\Arts\ElementorExtension\Managers\Tabs;
 use ArtsFluidDS\Arts\ElementorExtension\Managers\Widgets;
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit; // Exit if accessed directly.
+if (!defined('ABSPATH')) {
+    exit;
+    // Exit if accessed directly.
 }
-
 /**
  * Typed managers container for ArtsElementorExtension.
  *
@@ -27,7 +21,8 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @property Tabs $tabs
  * @property Widgets $widgets
  *
- * @package ArtsFluidDS\Arts\ElementorExtension\Containers
+ * @package \ArtsFluidDS\Arts\ElementorExtension\Containers
  */
-class ManagersContainer extends BaseManagersContainer {
+class ManagersContainer extends BaseManagersContainer
+{
 }

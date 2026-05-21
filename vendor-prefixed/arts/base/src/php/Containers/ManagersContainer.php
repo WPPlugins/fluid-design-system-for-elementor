@@ -1,9 +1,4 @@
 <?php
-/**
- * @license GPL-3.0-or-later
- *
- * Modified by Artem Semkin on 07-April-2026 using {@see https://github.com/BrianHenryIE/strauss}.
- */
 
 namespace ArtsFluidDS\Arts\Base\Containers;
 

@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit80cbd5b51ea94b4c0737cf70fcef13b9
+class ComposerStaticInitdf038977f4782aa7a6673ba481f0397d
 {
     public static $prefixLengthsPsr4 = array (
         'A' =>
@@ -64,6 +64,9 @@ class ComposerStaticInit80cbd5b51ea94b4c0737cf70fcef13b9
         'ArtsFluidDS\\Arts\\Utilities\\Traits\\URL' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/URL.php',
         'ArtsFluidDS\\Arts\\Utilities\\Traits\\WooCommerce' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/WooCommerce.php',
         'ArtsFluidDS\\Arts\\Utilities\\Utilities' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Utilities.php',
+        'ArtsFluidDS\\Composer\\Autoload\\ClassLoader' => __DIR__ . '/../..' . '/vendor-prefixed/composer/ClassLoader.php',
+        'ArtsFluidDS\\Composer\\Autoload\\ComposerStaticInit7a4acdd13e229f5f9b25d21abe8857d6' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_static.php',
+        'ArtsFluidDS\\Composer\\InstalledVersions' => __DIR__ . '/../..' . '/vendor-prefixed/composer/InstalledVersions.php',
         'Arts\\FluidDesignSystem\\Base\\Manager' => __DIR__ . '/../..' . '/src/php/Base/Manager.php',
         'Arts\\FluidDesignSystem\\Base\\ManagersContainer' => __DIR__ . '/../..' . '/src/php/Base/ManagersContainer.php',
         'Arts\\FluidDesignSystem\\Base\\Plugin' => __DIR__ . '/../..' . '/src/php/Base/Plugin.php',
@@ -87,15 +90,16 @@ class ComposerStaticInit80cbd5b51ea94b4c0737cf70fcef13b9
         'Arts\\FluidDesignSystem\\Managers\\Units' => __DIR__ . '/../..' . '/src/php/Managers/Units.php',
         'Arts\\FluidDesignSystem\\Plugin' => __DIR__ . '/../..' . '/src/php/Plugin.php',
         'Arts\\FluidDesignSystem\\Services\\KitRepeaterService' => __DIR__ . '/../..' . '/src/php/Services/KitRepeaterService.php',
+        'ComposerAutoloaderInit7a4acdd13e229f5f9b25d21abe8857d6' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_real.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit80cbd5b51ea94b4c0737cf70fcef13b9::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit80cbd5b51ea94b4c0737cf70fcef13b9::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit80cbd5b51ea94b4c0737cf70fcef13b9::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitdf038977f4782aa7a6673ba481f0397d::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitdf038977f4782aa7a6673ba481f0397d::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitdf038977f4782aa7a6673ba481f0397d::$classMap;
 
         }, null, ClassLoader::class);
     }
