@@ -1,6 +1,6 @@
 {
-    "packages": {
-        "0": {
+    "packages": [
+        {
             "name": "arts/base",
             "version": "v1.1.0",
             "version_normalized": "1.1.0.0",
@@ -52,19 +52,19 @@
             },
             "install-path": "../arts/base"
         },
-        "1": {
+        {
             "name": "arts/elementor-extension",
             "version": "dev-master",
             "version_normalized": "dev-master",
             "source": {
                 "type": "git",
                 "url": "https://github.com/artkrsk/arts-elementor-extension.git",
-                "reference": "d6deeabede313f94a89bdffecbb9d379ff3148d3"
+                "reference": "d06a7c8941920fa2a2f3f96289edd99e61003f9c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/artkrsk/arts-elementor-extension/zipball/d6deeabede313f94a89bdffecbb9d379ff3148d3",
-                "reference": "d6deeabede313f94a89bdffecbb9d379ff3148d3",
+                "url": "https://api.github.com/repos/artkrsk/arts-elementor-extension/zipball/d06a7c8941920fa2a2f3f96289edd99e61003f9c",
+                "reference": "d06a7c8941920fa2a2f3f96289edd99e61003f9c",
                 "shasum": ""
             },
             "require": {
@@ -86,7 +86,7 @@
                 "wp-coding-standards/wpcs": "^3.0",
                 "yoast/phpunit-polyfills": "^4.0"
             },
-            "time": "2026-03-19T13:28:10+00:00",
+            "time": "2026-05-15T19:15:37+00:00",
             "default-branch": true,
             "type": "library",
             "installation-source": "dist",
@@ -112,19 +112,19 @@
             },
             "install-path": "../arts/elementor-extension"
         },
-        "3": {
+        {
             "name": "arts/utilities",
             "version": "dev-master",
             "version_normalized": "dev-master",
             "source": {
                 "type": "git",
                 "url": "https://github.com/artkrsk/arts-utilities.git",
-                "reference": "f6835543dfb8c17786dc51c28728dcef661fc58c"
+                "reference": "1bdf232db458bbef0205ddbb29aff5f402b048da"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/artkrsk/arts-utilities/zipball/f6835543dfb8c17786dc51c28728dcef661fc58c",
-                "reference": "f6835543dfb8c17786dc51c28728dcef661fc58c",
+                "url": "https://api.github.com/repos/artkrsk/arts-utilities/zipball/1bdf232db458bbef0205ddbb29aff5f402b048da",
+                "reference": "1bdf232db458bbef0205ddbb29aff5f402b048da",
                 "shasum": ""
             },
             "require": {
@@ -142,7 +142,7 @@
                 "szepeviktor/phpstan-wordpress": "^2.0",
                 "wp-coding-standards/wpcs": "^3.0"
             },
-            "time": "2026-04-10T04:50:26+00:00",
+            "time": "2026-05-27T21:42:40+00:00",
             "default-branch": true,
             "type": "library",
             "installation-source": "dist",
@@ -168,7 +168,7 @@
             },
             "install-path": "../arts/utilities"
         }
-    },
+    ],
     "dev": false,
     "dev-package-names": []
 }

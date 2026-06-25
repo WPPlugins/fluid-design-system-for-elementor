@@ -79,7 +79,7 @@ trait Frontend
                 if ($file['type'] === 'script') {
                     self::enqueue_dynamic_load_script('asset', array('handle' => $file_handle, 'dynamic_load_handle' => $args['handle'], 'dynamic_load_prevent_autoload' => isset($file['lazy']) ? $file['lazy'] : $args['dynamic_load_prevent_autoload'], 'preload_type' => $args['preload_type'], 'src' => $file_src, 'deps' => $args['deps'], 'ver' => $args['ver'], 'args' => $args['args']));
                 } elseif ($file['type'] === 'style') {
-                    self::enqueue_dynamic_load_style(array('handle' => $file_handle, 'src' => $file_src, 'dynamic_load_prevent_autoload' => isset($file['lazy']) ? $file['lazy'] : $args['dynamic_load_prevent_autoload'], 'preload_type' => $args['preload_type']));
+                    self::enqueue_dynamic_load_style(array('handle' => $file_handle, 'src' => $file_src, 'ver' => $args['ver'], 'dynamic_load_prevent_autoload' => isset($file['lazy']) ? $file['lazy'] : $args['dynamic_load_prevent_autoload'], 'preload_type' => $args['preload_type']));
                 }
                 $files_deps[] = $file_handle;
             }

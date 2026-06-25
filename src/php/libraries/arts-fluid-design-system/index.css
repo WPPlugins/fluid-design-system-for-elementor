@@ -5,7 +5,7 @@
  * License: GPL-3.0
  * Website: https://artemsemkin.com
  * Repository: https://github.com/artkrsk/fluid-design-system-for-elementor
- * Generated on: 2026-05-21
+ * Generated on: 2026-06-25
  */
 
 .e-units-fluid input:not(.e-fluid-inline-input) {
@@ -311,4 +311,56 @@
 .e-fluid-save-preset-dialog .e-fluid-dialog-input {
   flex: 1;
   min-width: 0;
+}
+
+.e-fluid-preview-switcher {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  width: 100%;
+}
+.e-fluid-preview-switcher.e-hidden {
+  display: none;
+}
+
+.e-fluid-preview-switcher__label {
+  color: var(--e-a-color-txt-muted);
+  font-size: var(--control-title-size);
+  margin-inline-end: auto;
+}
+
+.e-fluid-preview-switcher__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 2px 8px;
+  background-color: var(--e-a-bg-default);
+  border: var(--e-a-border-bold);
+  border-radius: var(--e-a-border-radius);
+  color: var(--e-a-color-txt);
+  font-family: inherit;
+  font-size: var(--control-title-size);
+  line-height: 1.5;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+}
+.e-fluid-preview-switcher__btn i {
+  font-size: 12px;
+}
+.e-fluid-preview-switcher__btn:hover {
+  border-color: var(--e-a-border-color-bold);
+}
+.e-fluid-preview-switcher__btn.is-active {
+  background-color: var(--e-a-bg-active-bold);
+  border-color: var(--e-a-border-color-bold);
+  color: var(--e-a-color-txt-accent);
+}
+
+body.arts-fluid-preview-active #elementor-preview-responsive-wrapper {
+  width: var(--arts-fluid-preview-width) !important;
+  min-width: 0 !important;
+  margin-inline: auto;
+  transition: width 0.2s ease;
 }
