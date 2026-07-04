@@ -2,9 +2,9 @@
   'root' => 
   array (
     'name' => 'arts/fluid-design-system',
-    'pretty_version' => 'v2.5.0',
-    'version' => '2.5.0.0',
-    'reference' => 'e4d3baa6adbbbac70ddc288b9cce9ab10b9ddb11',
+    'pretty_version' => 'v2.5.1',
+    'version' => '2.5.1.0',
+    'reference' => 'b06e485a77c084f674dec274ac6f2eb6f7cf1037',
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
