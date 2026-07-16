@@ -5,7 +5,7 @@
  * License: GPL-3.0
  * Website: https://artemsemkin.com
  * Repository: https://github.com/artkrsk/fluid-design-system-for-elementor
- * Generated on: 2026-07-04
+ * Generated on: 2026-07-16
  */
 
 .e-units-fluid input:not(.e-fluid-inline-input) {
@@ -311,6 +311,19 @@
 .e-fluid-save-preset-dialog .e-fluid-dialog-input {
   flex: 1;
   min-width: 0;
+}
+.e-fluid-save-preset-dialog.e-fluid-dialog-busy .e-global__confirm-message {
+  pointer-events: none;
+  opacity: 0.6;
+}
+.e-fluid-save-preset-dialog .e-fluid-dialog-spinner {
+  margin-right: 4px;
+}
+.e-fluid-save-preset-dialog .e-fluid-dialog-error {
+  margin-top: 8px;
+  color: var(--e-a-color-danger);
+  font-size: 12px;
+  line-height: 1.3;
 }
 
 .e-fluid-preview-switcher {
