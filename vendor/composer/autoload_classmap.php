@@ -50,7 +50,7 @@ return array(
     'ArtsFluidDS\\Arts\\Utilities\\Traits\\WooCommerce' => $baseDir . '/vendor-prefixed/arts/utilities/src/php/Traits/WooCommerce.php',
     'ArtsFluidDS\\Arts\\Utilities\\Utilities' => $baseDir . '/vendor-prefixed/arts/utilities/src/php/Utilities.php',
     'ArtsFluidDS\\Composer\\Autoload\\ClassLoader' => $baseDir . '/vendor-prefixed/composer/ClassLoader.php',
-    'ArtsFluidDS\\Composer\\Autoload\\ComposerStaticInitcb5ad41b64b05e08c1712dcd5a1907ae' => $baseDir . '/vendor-prefixed/composer/autoload_static.php',
+    'ArtsFluidDS\\Composer\\Autoload\\ComposerStaticInitf221d13f3a43e52545e1de575248823e' => $baseDir . '/vendor-prefixed/composer/autoload_static.php',
     'ArtsFluidDS\\Composer\\InstalledVersions' => $baseDir . '/vendor-prefixed/composer/InstalledVersions.php',
     'Arts\\FluidDesignSystem\\Base\\Manager' => $baseDir . '/src/php/Base/Manager.php',
     'Arts\\FluidDesignSystem\\Base\\ManagersContainer' => $baseDir . '/src/php/Base/ManagersContainer.php',
@@ -75,6 +75,6 @@ return array(
     'Arts\\FluidDesignSystem\\Managers\\Units' => $baseDir . '/src/php/Managers/Units.php',
     'Arts\\FluidDesignSystem\\Plugin' => $baseDir . '/src/php/Plugin.php',
     'Arts\\FluidDesignSystem\\Services\\KitRepeaterService' => $baseDir . '/src/php/Services/KitRepeaterService.php',
-    'ComposerAutoloaderInitcb5ad41b64b05e08c1712dcd5a1907ae' => $baseDir . '/vendor-prefixed/composer/autoload_real.php',
+    'ComposerAutoloaderInitf221d13f3a43e52545e1de575248823e' => $baseDir . '/vendor-prefixed/composer/autoload_real.php',
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
 );
