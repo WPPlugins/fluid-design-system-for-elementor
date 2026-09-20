@@ -12,7 +12,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Direct Kit meta manipulation for preset operations.
+ * Reads the Kit repeater meta directly, but never writes it directly: saves go through
+ * Elementor's `page` settings manager and are mirrored into the autosave document, so the
+ * open editor stays in sync.
  */
 class KitRepeaterService {
 
@@ -74,7 +76,8 @@ class KitRepeaterService {
 			}
 
 			if ( isset( $existing_item['_id'] ) && $existing_item['_id'] === $item_id ) {
-				// array_merge preserves custom_screen_width and other metadata
+				// array_merge keeps fields the caller omitted: the per-preset screen-width
+				// overrides and anything third parties added to the repeater.
 				$document_settings[ $control_id ][ $index ] = array_merge( $existing_item, $updated_fields );
 				$found                                      = true;
 				break;

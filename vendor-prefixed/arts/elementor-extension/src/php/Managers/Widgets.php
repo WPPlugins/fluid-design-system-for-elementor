@@ -125,8 +125,11 @@ class Widgets extends BaseManager
         if (!is_array($this->instances) || empty($this->instances)) {
             return '';
         }
-        if (!isset($GLOBALS['__arts_elementor_widget_handlers'])) {
-            $GLOBALS['__arts_elementor_widget_handlers'] = array();
+        // Read the cross-copy ledger into a local array. $GLOBALS entries are
+        // untyped, and anything could have written to this key first.
+        $registered = $GLOBALS['__arts_elementor_widget_handlers'] ?? array();
+        if (!is_array($registered)) {
+            $registered = array();
         }
         $handler_strings = array();
         foreach ($this->instances as $widget) {
@@ -134,17 +137,18 @@ class Widgets extends BaseManager
                 continue;
             }
             $name = method_exists($widget, 'get_name') ? $widget->get_name() : '';
-            if ($name && in_array($name, $GLOBALS['__arts_elementor_widget_handlers'], true)) {
+            if ($name && in_array($name, $registered, true)) {
                 continue;
             }
             $js = $widget->get_elementor_editor_handler_js_string();
             if (!empty($js)) {
                 $handler_strings[] = $js;
                 if ($name) {
-                    $GLOBALS['__arts_elementor_widget_handlers'][] = $name;
+                    $registered[] = $name;
                 }
             }
         }
+        $GLOBALS['__arts_elementor_widget_handlers'] = $registered;
         if (empty($handler_strings)) {
             return '';
         }

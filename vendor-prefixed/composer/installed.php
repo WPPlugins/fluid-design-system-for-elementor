@@ -2,9 +2,9 @@
   'root' => 
   array (
     'name' => 'arts/fluid-design-system',
-    'pretty_version' => 'v2.5.3',
-    'version' => '2.5.3.0',
-    'reference' => '1a82a5991a270e2639c4b4634b7adff5888e3aa3',
+    'pretty_version' => '2.5.4',
+    'version' => '2.5.4.0',
+    'reference' => NULL,
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
@@ -30,7 +30,7 @@
     array (
       'pretty_version' => 'dev-master',
       'version' => 'dev-master',
-      'reference' => 'd06a7c8941920fa2a2f3f96289edd99e61003f9c',
+      'reference' => '59cad042d24c31aa59965e6f542c07405d16133d',
       'type' => 'library',
       'install_path' => __DIR__ . '/../arts/elementor-extension',
       'aliases' => 
