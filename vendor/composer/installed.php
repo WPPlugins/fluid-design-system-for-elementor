@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'arts/fluid-design-system',
-        'pretty_version' => '2.5.4',
-        'version' => '2.5.4.0',
+        'pretty_version' => '2.5.5',
+        'version' => '2.5.5.0',
         'reference' => null,
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
@@ -40,8 +40,8 @@
             'dev_requirement' => true,
         ),
         'arts/fluid-design-system' => array(
-            'pretty_version' => '2.5.4',
-            'version' => '2.5.4.0',
+            'pretty_version' => '2.5.5',
+            'version' => '2.5.5.0',
             'reference' => null,
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
