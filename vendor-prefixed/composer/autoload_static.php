@@ -4,7 +4,7 @@
 
 namespace ArtsFluidDS\Composer\Autoload;
 
-class ComposerStaticInit31b9d962cdd5a34038a5730ccfadf448
+class ComposerStaticInit6d2072bf0d5294a9c6fb121f6a68699e
 {
     public static $prefixLengthsPsr4 = array (
         'A' =>
@@ -80,9 +80,9 @@ class ComposerStaticInit31b9d962cdd5a34038a5730ccfadf448
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit31b9d962cdd5a34038a5730ccfadf448::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit31b9d962cdd5a34038a5730ccfadf448::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit31b9d962cdd5a34038a5730ccfadf448::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit6d2072bf0d5294a9c6fb121f6a68699e::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit6d2072bf0d5294a9c6fb121f6a68699e::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit6d2072bf0d5294a9c6fb121f6a68699e::$classMap;
 
         }, null, ClassLoader::class);
     }

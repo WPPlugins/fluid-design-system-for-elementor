@@ -1,6 +1,6 @@
 {
   "name": "arts/fluid-design-system",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "description": "Fluid spacing and typography units for Elementor",
   "license": "GPL-3.0-or-later",
   "type": "wordpress-plugin",
@@ -25,7 +25,7 @@
     "ergebnis/composer-normalize": "^2.48",
     "php-stubs/woocommerce-stubs": "^11.0",
     "phpstan/phpstan": "^2.0",
-    "phpunit/phpunit": "^9.6",
+    "phpunit/phpunit": "^10.0",
     "squizlabs/php_codesniffer": "^3.13.4",
     "szepeviktor/phpstan-wordpress": "^2.0",
     "wp-coding-standards/wpcs": "^3.0",
