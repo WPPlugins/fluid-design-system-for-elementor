@@ -65,7 +65,7 @@ class ComposerStaticInitFluidDesignSystemForElementorPlugin
         'ArtsFluidDS\\Arts\\Utilities\\Traits\\WooCommerce' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Traits/WooCommerce.php',
         'ArtsFluidDS\\Arts\\Utilities\\Utilities' => __DIR__ . '/../..' . '/vendor-prefixed/arts/utilities/src/php/Utilities.php',
         'ArtsFluidDS\\Composer\\Autoload\\ClassLoader' => __DIR__ . '/../..' . '/vendor-prefixed/composer/ClassLoader.php',
-        'ArtsFluidDS\\Composer\\Autoload\\ComposerStaticInit6d2072bf0d5294a9c6fb121f6a68699e' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_static.php',
+        'ArtsFluidDS\\Composer\\Autoload\\ComposerStaticInit7aca5c328aa5aad3c0be54499ff2ee6f' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_static.php',
         'ArtsFluidDS\\Composer\\InstalledVersions' => __DIR__ . '/../..' . '/vendor-prefixed/composer/InstalledVersions.php',
         'Arts\\FluidDesignSystem\\Base\\Manager' => __DIR__ . '/../..' . '/src/php/Base/Manager.php',
         'Arts\\FluidDesignSystem\\Base\\ManagersContainer' => __DIR__ . '/../..' . '/src/php/Base/ManagersContainer.php',
@@ -90,7 +90,7 @@ class ComposerStaticInitFluidDesignSystemForElementorPlugin
         'Arts\\FluidDesignSystem\\Managers\\Units' => __DIR__ . '/../..' . '/src/php/Managers/Units.php',
         'Arts\\FluidDesignSystem\\Plugin' => __DIR__ . '/../..' . '/src/php/Plugin.php',
         'Arts\\FluidDesignSystem\\Services\\KitRepeaterService' => __DIR__ . '/../..' . '/src/php/Services/KitRepeaterService.php',
-        'ComposerAutoloaderInit6d2072bf0d5294a9c6fb121f6a68699e' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_real.php',
+        'ComposerAutoloaderInit7aca5c328aa5aad3c0be54499ff2ee6f' => __DIR__ . '/../..' . '/vendor-prefixed/composer/autoload_real.php',
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
     );
 
