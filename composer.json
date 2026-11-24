@@ -1,6 +1,6 @@
 {
   "name": "arts/fluid-design-system",
-  "version": "2.7.0",
+  "version": "2.7.1",
   "description": "Fluid spacing and typography units for Elementor",
   "license": "GPL-3.0-or-later",
   "type": "wordpress-plugin",
@@ -14,12 +14,13 @@
   "homepage": "https://artemsemkin.com",
   "require": {
     "php": ">=8.0",
+    "arts/base": "^1.2",
     "arts/elementor-extension": "@dev",
     "arts/utilities": "@dev"
   },
   "require-dev": {
     "arts/elementor-stubs": "^4.0",
-    "brianhenryie/strauss": "^0.31",
+    "brianhenryie/strauss": "^0.32",
     "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
     "doctrine/instantiator": "^2.0",
     "ergebnis/composer-normalize": "^2.48",
@@ -123,6 +124,6 @@
   "wordpress": {
     "Requires PHP": "8.0",
     "Requires at least": "6.0",
-    "Tested up to": "7.1"
+    "Tested up to": "7.2"
   }
 }

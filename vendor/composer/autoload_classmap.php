@@ -7,6 +7,7 @@ $baseDir = dirname($vendorDir);
 
 return array(
     'ArtsFluidDS\\Arts\\Base\\Containers\\ManagersContainer' => $baseDir . '/vendor-prefixed/arts/base/src/php/Containers/ManagersContainer.php',
+    'ArtsFluidDS\\Arts\\Base\\Elementor\\CacheClear' => $baseDir . '/vendor-prefixed/arts/base/src/php/Elementor/CacheClear.php',
     'ArtsFluidDS\\Arts\\Base\\Managers\\BaseManager' => $baseDir . '/vendor-prefixed/arts/base/src/php/Managers/BaseManager.php',
     'ArtsFluidDS\\Arts\\Base\\Plugins\\BasePlugin' => $baseDir . '/vendor-prefixed/arts/base/src/php/Plugins/BasePlugin.php',
     'ArtsFluidDS\\Arts\\ElementorExtension\\Containers\\ManagersContainer' => $baseDir . '/vendor-prefixed/arts/elementor-extension/src/php/Containers/ManagersContainer.php',
@@ -50,7 +51,7 @@ return array(
     'ArtsFluidDS\\Arts\\Utilities\\Traits\\WooCommerce' => $baseDir . '/vendor-prefixed/arts/utilities/src/php/Traits/WooCommerce.php',
     'ArtsFluidDS\\Arts\\Utilities\\Utilities' => $baseDir . '/vendor-prefixed/arts/utilities/src/php/Utilities.php',
     'ArtsFluidDS\\Composer\\Autoload\\ClassLoader' => $baseDir . '/vendor-prefixed/composer/ClassLoader.php',
-    'ArtsFluidDS\\Composer\\Autoload\\ComposerStaticInit7aca5c328aa5aad3c0be54499ff2ee6f' => $baseDir . '/vendor-prefixed/composer/autoload_static.php',
+    'ArtsFluidDS\\Composer\\Autoload\\ComposerStaticInit124fd569b055a251f817d01c0758e377' => $baseDir . '/vendor-prefixed/composer/autoload_static.php',
     'ArtsFluidDS\\Composer\\InstalledVersions' => $baseDir . '/vendor-prefixed/composer/InstalledVersions.php',
     'Arts\\FluidDesignSystem\\Base\\Manager' => $baseDir . '/src/php/Base/Manager.php',
     'Arts\\FluidDesignSystem\\Base\\ManagersContainer' => $baseDir . '/src/php/Base/ManagersContainer.php',
@@ -75,6 +76,6 @@ return array(
     'Arts\\FluidDesignSystem\\Managers\\Units' => $baseDir . '/src/php/Managers/Units.php',
     'Arts\\FluidDesignSystem\\Plugin' => $baseDir . '/src/php/Plugin.php',
     'Arts\\FluidDesignSystem\\Services\\KitRepeaterService' => $baseDir . '/src/php/Services/KitRepeaterService.php',
-    'ComposerAutoloaderInit7aca5c328aa5aad3c0be54499ff2ee6f' => $baseDir . '/vendor-prefixed/composer/autoload_real.php',
+    'ComposerAutoloaderInit124fd569b055a251f817d01c0758e377' => $baseDir . '/vendor-prefixed/composer/autoload_real.php',
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
 );

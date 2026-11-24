@@ -2,9 +2,9 @@
 Contributors: artemsemkin
 Tags: typography, spacing, responsive, fluid, elementor
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.0
-Stable tag: 2.7.0
+Stable tag: 2.7.1
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0
 Text Domain: fluid-design-system-for-elementor
@@ -30,6 +30,10 @@ With just a few clicks, you can:
 - Organize your presets into custom groups (e.g. "Border Radius", "Thumbnail Sizes") for better management.
 
 Say goodbye to manually tweaking every breakpoint. Say hello to automatic, intelligent design scaling with organized preset management.
+
+= ✅ Used in Velum and Trigger themes =
+
+My portfolio themes [Velum](https://artemsemkin.com/themes/velum/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=fluid-design-system-for-elementor) and [Trigger](https://artemsemkin.com/themes/trigger/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=fluid-design-system-for-elementor) both require Fluid Design System: their type and spacing come from its presets.
 
 == How It Works ==
 
@@ -199,6 +203,9 @@ The plugin uses the CSS `clamp()` function, which is supported by all modern bro
 5. Applying fluid unit for "gaps" control
 
 == Changelog ==
+
+= 2.7.1 – November 24, 2026 =
+* improved: full compatibility with WordPress 7.2
 
 = 2.7.0 – November 16, 2026 =
 * improved: fluid values in rem, em, % and other units now scale across the full range, not only px values.

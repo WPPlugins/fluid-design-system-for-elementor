@@ -7,6 +7,7 @@ $baseDir = dirname($vendorDir);
 
 return array(
     'ArtsFluidDS\\Arts\\Base\\Containers\\ManagersContainer' => $vendorDir . '/arts/base/src/php/Containers/ManagersContainer.php',
+    'ArtsFluidDS\\Arts\\Base\\Elementor\\CacheClear' => $vendorDir . '/arts/base/src/php/Elementor/CacheClear.php',
     'ArtsFluidDS\\Arts\\Base\\Managers\\BaseManager' => $vendorDir . '/arts/base/src/php/Managers/BaseManager.php',
     'ArtsFluidDS\\Arts\\Base\\Plugins\\BasePlugin' => $vendorDir . '/arts/base/src/php/Plugins/BasePlugin.php',
     'ArtsFluidDS\\Arts\\ElementorExtension\\Containers\\ManagersContainer' => $vendorDir . '/arts/elementor-extension/src/php/Containers/ManagersContainer.php',

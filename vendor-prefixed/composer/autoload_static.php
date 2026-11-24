@@ -4,7 +4,7 @@
 
 namespace ArtsFluidDS\Composer\Autoload;
 
-class ComposerStaticInit7aca5c328aa5aad3c0be54499ff2ee6f
+class ComposerStaticInit124fd569b055a251f817d01c0758e377
 {
     public static $prefixLengthsPsr4 = array (
         'A' =>
@@ -32,6 +32,7 @@ class ComposerStaticInit7aca5c328aa5aad3c0be54499ff2ee6f
 
     public static $classMap = array (
         'ArtsFluidDS\\Arts\\Base\\Containers\\ManagersContainer' => __DIR__ . '/..' . '/arts/base/src/php/Containers/ManagersContainer.php',
+        'ArtsFluidDS\\Arts\\Base\\Elementor\\CacheClear' => __DIR__ . '/..' . '/arts/base/src/php/Elementor/CacheClear.php',
         'ArtsFluidDS\\Arts\\Base\\Managers\\BaseManager' => __DIR__ . '/..' . '/arts/base/src/php/Managers/BaseManager.php',
         'ArtsFluidDS\\Arts\\Base\\Plugins\\BasePlugin' => __DIR__ . '/..' . '/arts/base/src/php/Plugins/BasePlugin.php',
         'ArtsFluidDS\\Arts\\ElementorExtension\\Containers\\ManagersContainer' => __DIR__ . '/..' . '/arts/elementor-extension/src/php/Containers/ManagersContainer.php',
@@ -80,9 +81,9 @@ class ComposerStaticInit7aca5c328aa5aad3c0be54499ff2ee6f
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit7aca5c328aa5aad3c0be54499ff2ee6f::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit7aca5c328aa5aad3c0be54499ff2ee6f::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit7aca5c328aa5aad3c0be54499ff2ee6f::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit124fd569b055a251f817d01c0758e377::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit124fd569b055a251f817d01c0758e377::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit124fd569b055a251f817d01c0758e377::$classMap;
 
         }, null, ClassLoader::class);
     }
