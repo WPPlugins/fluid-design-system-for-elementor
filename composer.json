@@ -1,6 +1,6 @@
 {
   "name": "arts/fluid-design-system",
-  "version": "2.7.2",
+  "version": "2.8.0",
   "description": "Fluid spacing and typography units for Elementor",
   "license": "GPL-3.0-or-later",
   "type": "wordpress-plugin",
@@ -91,10 +91,10 @@
       "@php -r \"is_dir('vendor-prefixed') || mkdir('vendor-prefixed');\""
     ],
     "post-install-cmd": [
-      "@php -r \"if (file_exists('vendor/bin/strauss')) { passthru(PHP_BINARY . ' vendor/bin/strauss', \\$code); if (\\$code) { exit(\\$code); } passthru('composer dump-autoload', \\$code); exit(\\$code); }\""
+      "@php -r \"if (file_exists('vendor/bin/strauss')) { passthru(escapeshellarg(PHP_BINARY) . ' vendor/bin/strauss', \\$code); if (\\$code) { exit(\\$code); } passthru('composer dump-autoload', \\$code); exit(\\$code); }\""
     ],
     "post-update-cmd": [
-      "@php -r \"if (file_exists('vendor/bin/strauss')) { passthru(PHP_BINARY . ' vendor/bin/strauss', \\$code); if (\\$code) { exit(\\$code); } passthru('composer dump-autoload', \\$code); exit(\\$code); }\""
+      "@php -r \"if (file_exists('vendor/bin/strauss')) { passthru(escapeshellarg(PHP_BINARY) . ' vendor/bin/strauss', \\$code); if (\\$code) { exit(\\$code); } passthru('composer dump-autoload', \\$code); exit(\\$code); }\""
     ],
     "prefix-namespaces": [
       "@php vendor/bin/strauss",

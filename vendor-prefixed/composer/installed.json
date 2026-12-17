@@ -61,24 +61,23 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/artkrsk/arts-elementor-extension.git",
-                "reference": "59cad042d24c31aa59965e6f542c07405d16133d"
+                "reference": "594723089ef865a247ceecb65df7736e36141763"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/artkrsk/arts-elementor-extension/zipball/59cad042d24c31aa59965e6f542c07405d16133d",
-                "reference": "59cad042d24c31aa59965e6f542c07405d16133d",
+                "url": "https://api.github.com/repos/artkrsk/arts-elementor-extension/zipball/594723089ef865a247ceecb65df7736e36141763",
+                "reference": "594723089ef865a247ceecb65df7736e36141763",
                 "shasum": ""
             },
             "require": {
-                "arts/base": "@dev",
-                "arts/utilities": "@dev",
+                "arts/base": "^1.1",
+                "arts/utilities": "^2.7",
                 "php": ">=8.0"
             },
             "require-dev": {
-                "arts/elementor-stubs": "@dev",
+                "arts/elementor-stubs": "^4.2",
                 "brain/monkey": "^2.6",
                 "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
-                "ergebnis/composer-normalize": "^2.48",
                 "php-stubs/acf-pro-stubs": "^6.5",
                 "php-stubs/woocommerce-stubs": "^10.5",
                 "phpstan/phpstan": "^2.0",
@@ -88,7 +87,8 @@
                 "wp-coding-standards/wpcs": "^3.0",
                 "yoast/phpunit-polyfills": "^4.0"
             },
-            "time": "2026-08-13T17:00:00+00:00",
+            "time": "2026-11-24T08:22:15+00:00",
+            "published-time": "2026-11-24T08:22:23+00:00",
             "default-branch": true,
             "type": "library",
             "installation-source": "dist",
@@ -116,24 +116,24 @@
         },
         {
             "name": "arts/utilities",
-            "version": "dev-master",
-            "version_normalized": "dev-master",
+            "version": "2.x-dev",
+            "version_normalized": "2.9999999.9999999.9999999-dev",
             "source": {
                 "type": "git",
                 "url": "https://github.com/artkrsk/arts-utilities.git",
-                "reference": "1bdf232db458bbef0205ddbb29aff5f402b048da"
+                "reference": "7aa07d6eb190a07cb9d14ef4d1a64722d82ccba5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/artkrsk/arts-utilities/zipball/1bdf232db458bbef0205ddbb29aff5f402b048da",
-                "reference": "1bdf232db458bbef0205ddbb29aff5f402b048da",
+                "url": "https://api.github.com/repos/artkrsk/arts-utilities/zipball/7aa07d6eb190a07cb9d14ef4d1a64722d82ccba5",
+                "reference": "7aa07d6eb190a07cb9d14ef4d1a64722d82ccba5",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.0"
             },
             "require-dev": {
-                "arts/elementor-stubs": "@dev",
+                "arts/elementor-stubs": "^4.2",
                 "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
                 "ergebnis/composer-normalize": "^2.48",
                 "php-stubs/acf-pro-stubs": "^6.5",
@@ -144,8 +144,8 @@
                 "szepeviktor/phpstan-wordpress": "^2.0",
                 "wp-coding-standards/wpcs": "^3.0"
             },
-            "time": "2026-05-27T21:42:40+00:00",
-            "default-branch": true,
+            "time": "2026-11-28T09:57:02+00:00",
+            "published-time": "2026-11-28T09:57:07+00:00",
             "type": "library",
             "installation-source": "dist",
             "autoload": {
@@ -166,7 +166,7 @@
             "description": "A comprehensive collection of utility methods for WordPress theme and plugin development, with a focus on Elementor integration.",
             "support": {
                 "issues": "https://github.com/artkrsk/arts-utilities/issues",
-                "source": "https://github.com/artkrsk/arts-utilities/tree/master"
+                "source": "https://github.com/artkrsk/arts-utilities/tree/2.x"
             },
             "install-path": "../arts/utilities"
         }

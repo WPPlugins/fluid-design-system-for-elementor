@@ -1,5 +1,5 @@
 /*!
- * Fluid Design System for Elementor v2.7.2
+ * Fluid Design System for Elementor v2.8.0
  * © 2026 Artem Semkin
  * License: GPLv3
  * https://artemsemkin.com/
